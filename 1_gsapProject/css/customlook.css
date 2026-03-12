@@ -1,0 +1,62 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    z-index: 67;
+    background-color: rgb(0, 0, 0);
+
+}
+
+.navbar-brand {
+    color: rgb(255, 255, 255);
+}
+
+.About {
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+.nav-link,
+a {
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+
+
+
+.Second {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+
+}
+
+.Gallery {
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+}
+
+.Third {
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+header {
+    max-height: 80vh;
+}
+
+.video {
+    width: 100%;
+    z-index: -1;
+}
+
+.footer {
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+.footer1 {
+    color: #ffffff;
+}
